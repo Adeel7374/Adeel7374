@@ -31,4 +31,4 @@ Flutter, React Native and Next.js on the front, Firebase, Supabase, .NET, Larave
 
 ## GitHub stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Adeel7374&show_icons=true&theme=dark&include_all_commits=true&count_private=true)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Adeel7374&show_icons=true&theme=dark&include_all_commits=true&count_private=true&cache_seconds=1800&v=2)
