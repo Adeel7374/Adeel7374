@@ -10,6 +10,8 @@ Flutter, React Native and Next.js on the front, Firebase, Supabase, .NET, Larave
 
 ## Skills
 
+![Skills](https://skillicons.dev/icons?i=flutter,dart,react,nextjs,ts,js,html,css,tailwind,firebase,supabase,dotnet,laravel,nodejs,go,git,github,gitlab,figma,vscode,androidstudio&theme=dark)
+
 **Mobile:** Flutter, Dart, React Native, Android
 
 **Backend:** Firebase, Supabase, .NET, Laravel, Node.js, Go, REST APIs
@@ -29,4 +31,4 @@ Flutter, React Native and Next.js on the front, Firebase, Supabase, .NET, Larave
 
 ## GitHub stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Adeel7374&show_icons=true&theme=dark)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Adeel7374&show_icons=true&theme=dark&include_all_commits=true&count_private=true)
