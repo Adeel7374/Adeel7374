@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Muhammad Adeel Riaz
 
-<!--
-**Adeel7374/Adeel7374** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Full Stack Developer** building mobile apps and web products end to end.
+Flutter, React Native and Next.js on the front, Firebase, Supabase, .NET, Laravel, Node.js and Go behind them.
 
-Here are some ideas to get you started:
+- Based in Lahore, Pakistan, working with clients remotely
+- Building: GetMortgageCalc, TechSeekers PDF, All-in-One Tools, Nexio VPN
+- Portfolio: https://tech-seekers.vercel.app
+- Contact: mianadee7374@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+**Mobile:** Flutter, Dart, React Native, Android
+
+**Backend:** Firebase, Supabase, .NET, Laravel, Node.js, Go, REST APIs
+
+**Web:** Next.js, React.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS
+
+**Tools:** Git, GitHub, GitLab, Figma, VS Code, Android Studio
+
+**AI:** AI Automation, OpenAI, Anthropic, Google Gemini API integrations
+
+## Featured projects
+
+- **GetMortgageCalc** - Free mortgage calculators for the UK, US, Canada and Australia: https://www.getmortgagecalc.com
+- **TechSeekers PDF** - Free online PDF and image tools: https://techseekerspdf.com
+- **All-in-One Tools** - Android app with 38 everyday tools
+- **Nexio VPN** - Android VPN app in production
+
+## GitHub stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Adeel7374&show_icons=true&theme=dark)
