@@ -6,7 +6,7 @@ Flutter, React Native and Next.js on the front, Firebase, Supabase, .NET, Larave
 - Based in Lahore, Pakistan, working with clients remotely
 - Building: GetMortgageCalc, TechSeekers PDF, All-in-One Tools, Nexio VPN
 - Portfolio: https://tech-seekers.vercel.app
-- Contact: mianadee7374@gmail.com
+- Contact: techseekersco@gmail.com
 
 ## Skills
 
